@@ -1,0 +1,50 @@
+# SelyuxSMPCore - config utama
+prefix: '&8[&dSelyux&8] &r'
+
+modules:
+  sit: true
+  tools: true
+  chat: true
+  arena: true
+
+sit:
+  # Sesuaikan jika posisi duduk terlihat terlalu tinggi/rendah
+  y-offset: -0.2
+  sit-on-stairs: true
+
+tools:
+  default-duration: 1d
+  max-duration: 3650d
+  max-size: 16
+  blocks-per-tick: 50
+  sound: 'block.amethyst_block.break'
+  pickaxe:
+    material: NETHERITE_PICKAXE
+    # Placeholder: {blocks} {size} {time}
+    name: '&#A303F9ᴀᴍᴇᴛʜʏѕᴛ ᴅʀɪʟʟ'
+    lore:
+      - '&7{blocks} Blocks Per Break'
+      - '&8Self Destruct'
+      - '&8{time}'
+    enchants: ['MENDING:1', 'EFFICIENCY:5', 'UNBREAKING:3']
+    disabled-blocks: [BEDROCK, OBSIDIAN]
+  sellaxe:
+    material: NETHERITE_AXE
+    # Placeholder: {multiplier} {time}
+    name: '&#A303F9ᴀᴍᴇᴛʜʏѕᴛ ѕᴇʟʟ ᴀxᴇ'
+    lore:
+      - '&7Instantly Sells All Items in A Chest'
+      - '&7Sell Multiplier: &dx{multiplier}'
+      - '&8Self Destruct'
+      - '&8{time}'
+    enchants: ['MENDING:1', 'EFFICIENCY:5', 'UNBREAKING:3']
+
+chat:
+  item-tokens: ['[item]', '[i]']
+  inv-tokens: ['[inv]', '[inventory]']
+  ender-tokens: ['[ender]', '[ec]']
+
+arena:
+  max-volume: 2000000
+  blocks-per-tick: 5000
+  clear-items: true

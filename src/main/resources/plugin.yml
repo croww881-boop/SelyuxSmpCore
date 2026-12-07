@@ -1,0 +1,43 @@
+name: SelyuxSMPCore
+version: 1.0.0
+main: id.selyux.core.SelyuxCore
+api-version: '1.21'
+author: Selyux
+description: All-in-one SMP core (sit, tools, interactive chat, arena)
+softdepend: [Vault]
+
+commands:
+  selyuxcore:
+    description: Perintah utama SelyuxSMPCore
+    usage: /<command> [reload|info]
+    aliases: [ssc]
+  sit:
+    description: Duduk
+    usage: /<command>
+  lay:
+    description: Berbaring
+    usage: /<command>
+  crawl:
+    description: Merangkak
+    usage: /<command>
+  tools:
+    description: Pickaxe multibreak dan sellaxe
+    usage: /<command> <give|reload> ...
+    aliases: [n4tools]
+  arena:
+    description: Kelola arena
+    usage: /<command> <pos1|pos2|create|save|reset|delete|list|tp|auto>
+
+permissions:
+  selyux.admin: {default: op}
+  selyux.sit: {default: true}
+  selyux.sit.block: {default: true}
+  selyux.lay: {default: true}
+  selyux.crawl: {default: true}
+  selyux.tools.admin: {default: op}
+  selyux.arena.admin: {default: op}
+  selyux.arena.reset: {default: op}
+  selyux.chat.item: {default: true}
+  selyux.chat.inv: {default: true}
+  selyux.chat.ender: {default: true}
+  selyux.chat.view: {default: true}
